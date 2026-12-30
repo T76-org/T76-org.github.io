@@ -2,3 +2,4 @@
 /drpd/app/* https://ucdevices.com/drpd/app/:splat 301
 /drpd/docs https://ucdevices.com/drpd/docs/ 301
 /drpd/docs/* https://ucdevices.com/drpd/docs/:splat 301
+/drpd/releases/* https://ucdevices.com/drpd/releases/:splat 301
